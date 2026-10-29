@@ -1,0 +1,39 @@
+# Name of your workflow that appears in GitHub Actions tab
+name: CI/CD Pipeline
+
+# "on" defines the triggers: when should this workflow run?
+on:
+  push:
+    branches: [ "main" ] # Runs whenever you push code to the main branch
+  pull_request:
+    branches: [ "main" ] # Runs whenever someone opens a pull request into main
+
+# "jobs" define the actual tasks that will execute
+jobs:
+  build-and-test: # No tests yet so this is just a build
+    # Runs on a fresh virtual machine provided by GitHub using Ubuntu Linux
+    runs-on: ubuntu-latest
+
+    steps:
+      # Step 1: Check out your repository code so the runner can access your files
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      # Step 2: Set up Node.js environment on the virtual machine
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20 # Using a stable, modern Node version
+          cache: 'npm'   # Caches your node_modules to make future runs faster
+
+      # Step 3: Install all project dependencies defined in package.json
+      - name: Install dependencies
+        run: npm ci
+
+      # Step 4: Run the TypeScript and Vite build process to catch compilation errors
+      - name: Run Build Verification
+        run: npm run build
+
+      # Step 5: Execute your test suite using Vitest (COMING SOON)
+      # - name: Run Tests
+      #   run: npm test -- --run
