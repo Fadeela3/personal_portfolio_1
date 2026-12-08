@@ -139,8 +139,8 @@ export function AboutPage() {
 
             <div className="space-y-2 text-slate-400 text-[11px]">
               <p><span className="text-blue-400">"status"</span>: <span className="text-emerald-400">"Seeking Entry-Level SWE Roles"</span>,</p>
-              <p><span className="text-blue-400">"interests"</span>: [<span className="text-amber-300">"Psychology"</span>, <span className="text-amber-300">"Quantum"</span>, <span className="text-amber-300">"Robotics"</span>, <span className="text-amber-300">"Neuroscience"</span>, <span className="text-amber-300">"Religious Studies"</span>, <span className="text-amber-300">"Space"</span>, <span className="text-amber-300">"Travel"</span>]</p>
-              <p><span className="text-blue-400">"hobbies"</span>: [<span className="text-slate-200">"PC Building"</span>, <span className="text-slate-200">"Gaming"</span>, <span className="text-slate-200">"K-Dramas / Anime"</span>, <span className="text-slate-200">"Viola / Keyboard"</span>]</p>
+              <p><span className="text-blue-400">"interests"</span>: [<span className="text-amber-300">"Psychology"</span>, <span className="text-amber-300">"Science"</span>, <span className="text-amber-300">"Quantum"</span>, <span className="text-amber-300">"Robotics"</span>, <span className="text-amber-300">"Neuroscience"</span>, <span className="text-amber-300">"Religious Studies"</span>, <span className="text-amber-300">"Space"</span>, <span className="text-amber-300">"Travel"</span>]</p>
+              <p><span className="text-blue-400">"hobbies"</span>: [<span className="text-slate-200">"Reading"</span>, <span className="text-slate-200">"PC Building"</span>, <span className="text-slate-200">"Gaming"</span>, <span className="text-slate-200">"K-Dramas / Anime"</span>, <span className="text-slate-200">"Viola / Keyboard"</span>]</p>
             </div>
           </div>
 
